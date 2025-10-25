@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #8a79db, #2c2c3a);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main page container holding two separate blocks */
+.page-container {
+  display: flex;
+  align-items: center;
+  gap: 300px; /* ensures blocks do not collide */
+}
+
+/* ------------------------------
+   LEFT: Spooky Clock Image
+-------------------------------- */
+.clock-block {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.spooky-clock {
+  max-width: 300px;
+  opacity: 0.9; /* faded, subtle */
+}
+
+/* ------------------------------
+   RIGHT: Stopwatch Block
+-------------------------------- */
+.stopwatch-block {
+  flex: 1;
+  background: rgb(21, 20, 37);
+  padding: 100px;
+  border-radius: 20px;
+  backdrop-filter: blur(8px);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  color: #ffffffcc;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.display {
+  font-size: 2.5em;
+  color: #fff;
+  background: rgb(12, 12, 12);
+  padding: 20px 30px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  margin-bottom: 20px;
+}
+
+.buttons button {
+  background: #555bb0;
+  color: white;
+  border: none;
+  outline: none;
+  padding: 12px 0;
+  margin: 8px 0;
+  border-radius: 10px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.buttons button:hover {
+  transform: translateY(-2px);
+  background: #8d85ff;
+  box-shadow: 0 4px 12px rgba(108, 99, 255, 0.3);
+}
+
+#laps {
+  list-style: none;
+  max-height: 150px;
+  overflow-y: auto;
+  width: 100%;
+  text-align: left;
+  padding: 0 10px;
+  margin-bottom: 15px;
+}
+
+#laps li {
+  background: rgba(255, 255, 255, 0.08);
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 8px;
+  color: #eee;
+  font-size: 0.95em;
+}
+
+.lap-stats p {
+  color: #fff;
+  margin: 5px 0;
+  font-weight: 500;
+}

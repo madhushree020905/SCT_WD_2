@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopwatch App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-container">
+    
+    <!-- LEFT: Spooky Clock Image -->
+    <div class="clock-block">
+      <img src="https://static.vecteezy.com/system/resources/previews/052/852/806/large_2x/blue-neon-stopwatch-icon-glowing-on-dark-background-vector.jpg" alt="Spooky Clock" class="spooky-clock">
+    </div>
+
+    <!-- RIGHT: Stopwatch Block -->
+    <div class="stopwatch-block">
+      <h1>⏱ Stopwatch</h1>
+      <div class="display" id="display">00:00:00</div>
+      <div class="buttons">
+        <button id="start">Start</button>
+        <button id="pause">Pause</button>
+        <button id="reset">Reset</button>
+        <button id="lap">Lap</button>
+      </div>
+      <ul id="laps"></ul>
+      <div class="lap-stats">
+        <p id="highestLap">Highest Lap: --</p>
+        <p id="lowestLap">Lowest Lap: --</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
